@@ -6,9 +6,7 @@ One question goes in, and the AI refracts it into the best visual format — a t
 
 ## Demo
 
-https://github.com/user-attachments/assets/demo.mov
-
-> Replace the URL above with your actual video link after pushing to GitHub. GitHub will host the `.mov` when you drag it into a release, issue, or PR description — then copy that URL here.
+https://github.com/user-attachments/assets/4b0a23db-c011-4e66-96bb-561b258cb506
 
 ## What It Does
 
