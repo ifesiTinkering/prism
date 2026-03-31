@@ -49,72 +49,74 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  /* Sigma Design System — Light Mode (Liquid Glass aesthetic) */
+  --background: #F5F4F2;
+  --foreground: #434242;
+  --card: rgba(255, 255, 255, 0.72);
+  --card-foreground: #434242;
+  --popover: #FFFFFF;
+  --popover-foreground: #434242;
+  --primary: #0088FF;
+  --primary-foreground: #FFFFFF;
+  --secondary: #EAE9E8;
+  --secondary-foreground: #434242;
+  --muted: #F7F6F5;
+  --muted-foreground: #939292;
+  --accent: #EAE9E8;
+  --accent-foreground: #434242;
+  --destructive: #FF383C;
+  --border: #D6D5D4;
+  --input: #D6D5D4;
+  --ring: #0088FF;
+  --chart-1: #0088FF;
+  --chart-2: #34C759;
+  --chart-3: #FF8D28;
+  --chart-4: #6155F5;
+  --chart-5: #00C3D0;
+  --radius: 0.75rem;
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #434242;
+  --sidebar-primary: #0088FF;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #F7F6F5;
+  --sidebar-accent-foreground: #434242;
+  --sidebar-border: #EAE9E8;
+  --sidebar-ring: #0088FF;
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  /* Sigma Design System — Dark Mode */
+  --background: #1F1E1E;
+  --foreground: #F5F4F2;
+  --card: rgba(30, 30, 29, 0.8);
+  --card-foreground: #F5F4F2;
+  --popover: #1E1E1D;
+  --popover-foreground: #F5F4F2;
+  --primary: #0091FF;
+  --primary-foreground: #FFFFFF;
+  --secondary: #2E2E2D;
+  --secondary-foreground: #F5F4F2;
+  --muted: #2E2E2D;
+  --muted-foreground: #939290;
+  --accent: #2E2E2D;
+  --accent-foreground: #F5F4F2;
+  --destructive: #FF4245;
+  --border: #3C3C3B;
+  --input: #3C3C3B;
+  --ring: #0091FF;
+  --chart-1: #0091FF;
+  --chart-2: #30D158;
+  --chart-3: #FF9230;
+  --chart-4: #6B5DFF;
+  --chart-5: #00D2E0;
+  --sidebar: #1E1E1D;
+  --sidebar-foreground: #F5F4F2;
+  --sidebar-primary: #0091FF;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #2E2E2D;
+  --sidebar-accent-foreground: #F5F4F2;
+  --sidebar-border: #3C3C3B;
+  --sidebar-ring: #0091FF;
 }
 
 @layer base {
@@ -127,4 +129,24 @@
   html {
     @apply font-sans;
   }
+}
+
+/* Hide React Flow attribution */
+.react-flow__attribution {
+  display: none !important;
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: oklch(0.5 0 0 / 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(0.5 0 0 / 0.5);
 }
